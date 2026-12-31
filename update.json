@@ -1,0 +1,21 @@
+{
+  "version": "0.001",
+  "url": "",
+  "links": {
+    "x": "",
+    "patreon": "",
+    "itch": ""
+  },
+  "title": {
+    "en": "InkTease update",
+    "ru": "Обновление InkTease"
+  },
+  "message": {
+    "en": "A new version of InkTease is available.",
+    "ru": "Доступна новая версия InkTease."
+  },
+  "button": {
+    "en": "Download",
+    "ru": "Скачать"
+  }
+}
