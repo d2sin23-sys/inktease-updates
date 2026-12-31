@@ -8,14 +8,35 @@
   },
   "title": {
     "en": "InkTease update",
-    "ru": "Обновление InkTease"
+    "ru": "Обновление InkTease",
+    "de": "InkTease-Update",
+    "es": "Actualización de InkTease",
+    "pt_BR": "Atualização do InkTease",
+    "fr": "Mise à jour d’InkTease",
+    "pl": "Aktualizacja InkTease",
+    "zh_CN": "InkTease 更新",
+    "ja": "InkTease アップデート"
   },
   "message": {
     "en": "A new version of InkTease is available.",
-    "ru": "Доступна новая версия InkTease."
+    "ru": "Доступна новая версия InkTease.",
+    "de": "Eine neue Version von InkTease ist verfügbar.",
+    "es": "Hay una nueva versión de InkTease disponible.",
+    "pt_BR": "Uma nova versão do InkTease está disponível.",
+    "fr": "Une nouvelle version d’InkTease est disponible.",
+    "pl": "Dostępna jest nowa wersja InkTease.",
+    "zh_CN": "InkTease 新版本已发布。",
+    "ja": "InkTease の新しいバージョンが公開されました。"
   },
   "button": {
     "en": "Download",
-    "ru": "Скачать"
+    "ru": "Скачать",
+    "de": "Herunterladen",
+    "es": "Descargar",
+    "pt_BR": "Baixar",
+    "fr": "Télécharger",
+    "pl": "Pobierz",
+    "zh_CN": "下载",
+    "ja": "ダウンロード"
   }
 }
